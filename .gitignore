@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# PyInstaller / build output
+server/build/
+server/dist/
+build/
+dist/
+
+# Unity generated folders
+client/Library/
+client/Logs/
+client/Temp/
+client/Obj/
+client/Build/
+client/Builds/
+client/UserSettings/
+client/MemoryCaptures/
+client/Recordings/
+
+# Unity generated files
+client/*.csproj
+client/*.sln
+client/*.suo
+client/*.user
+client/*.userprefs
+client/*.pidb
+client/*.booproj
+client/*.svd
+client/*.pdb
+client/*.mdb
+client/sysinfo.txt
+
+# IDE / OS
+.idea/
+.vscode/
+.vs/
+*.swp
+*.tmp
+Thumbs.db
+Desktop.ini
+
